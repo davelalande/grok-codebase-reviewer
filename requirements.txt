@@ -1,0 +1,19 @@
+# requirements.txt - Grok Codebase Reviewer Dependencies
+
+# UI Framework - Modern styling for tkinter
+ttkbootstrap>=1.10.1
+
+# HTTP requests for Grok API communication  
+requests>=2.31.0
+
+# Text processing and encoding detection
+chardet>=5.2.0
+
+# Note: tkinter is included with Python standard library
+# If tkinter is not available (some Linux distributions), install with:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# CentOS/RHEL: sudo yum install tkinter
+# Or: sudo dnf install python3-tkinter
+
+# Minimum Python version: 3.7+
+# Recommended: Python 3.8+

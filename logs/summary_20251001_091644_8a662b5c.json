@@ -1,0 +1,14 @@
+{
+  "session_id": "20251001_091644_8a662b5c",
+  "start_time": "2025-10-01T09:16:44.743513",
+  "end_time": "2025-10-01T10:19:29.791431",
+  "model_used": "grok-code-fast-1",
+  "total_cost": 0.0011826,
+  "total_tokens": 5913,
+  "message_count": 2,
+  "codebase_files": 1,
+  "codebase_chars": 4142,
+  "template_used": "",
+  "success": true,
+  "error_count": 0
+}
